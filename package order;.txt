@@ -1,0 +1,44 @@
+package order;
+package order;
+class Order
+{
+private int orderId;
+private String customerName;
+private String foodName;
+private int quantity;
+private double unitPrice;
+private double totalAmount;
+Order(int orderId,String customername,String foodName,int quantity,double unitPrice, double totalAmount)
+{
+this.orderId = orderId;
+this.customerName = customerName;
+this.foodName = foodName;
+this.quantity = quantity;
+this.unitPrice = unitPrice;
+this.totalAmount = totalAmount;
+}
+public void calculateOrderAmount()
+{
+Total Amount = Quantity × Unit Price
+}
+public void displayOrderDetails()
+{
+System.out.println((orderId + " " + customerName + " " + foodName + " " + quantity + " " + unitPrice + " " + totalAmount)
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
